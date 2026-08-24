@@ -1,4 +1,4 @@
-# Hi, I'm Neha 👋
+# Hi, I'm Neha K A
 
 ### CSE Undergraduate | Software Development | Problem Solving
 
